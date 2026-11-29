@@ -56,6 +56,15 @@ The npm launcher requires Node.js 22.12 or later in the 22.x series, or Node.js
 and musl), and Windows x64. Linux musl requires `libstdc++`. Keep optional
 dependencies enabled so npm can install your system's binary.
 
+## Mobile
+
+`qa mobile` installs the version-matched mobile runtime pack on first use;
+`qa install mobile` installs it ahead of time. A valid installed pack supports
+offline mobile CLI commands. Local Android runs still require the Android SDK,
+ADB, and a JDK. `qa cache prune` retains all mobile pack versions so running
+sessions can continue reading their assets. The standalone `momentic-mobile`
+command remains available.
+
 ## Authentication
 
 Sign in once to share credentials with the Momentic CLIs:
