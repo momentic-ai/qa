@@ -1,5 +1,17 @@
 # qa
 
+## 0.39.0
+
+### Minor Changes
+
+- 43a73fc: Add mobile support to the QA CLI
+
+### Patch Changes
+
+- e5263ef: Preserve the selected platform launcher throughout Mo QA setup and testing.
+- 8675af1: Point Mo session setup to the QA CLI.
+- bb023dc: Fix qa binaries failing at startup with a missing `playwright-core/package.json`
+
 ## 0.38.0
 
 ### Minor Changes
