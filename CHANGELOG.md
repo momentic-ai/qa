@@ -1,5 +1,16 @@
 # qa
 
+## 0.40.0
+
+### Minor Changes
+
+- e0dd93d: Add the `qa uninstall` command for global npm and standalone installs.
+- f5c844f: Connect the QA CLI through browser onboarding; time out stalled sign-in requests.
+
+### Patch Changes
+
+- c772b5c: Label screenshot page URLs in exported findings.
+
 ## 0.39.1
 
 ### Patch Changes
