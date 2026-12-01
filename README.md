@@ -89,6 +89,19 @@ npm install -g qa@latest
 For a project dependency, update `qa` with your project's package manager.
 `qa upgrade` prints these instructions without replacing npm-managed files.
 
+## Uninstall
+
+For npm installs, `qa uninstall` prints package-manager instructions without
+removing npm-managed files. Run `npm uninstall -g qa` for a global npm install.
+For a project install, use its package manager from the project root, e.g.
+`npm uninstall qa`, `pnpm remove qa`, or `yarn remove qa`. For the Windows
+Server 2016 Node compatibility package, replace `qa` with `@momentic/qa-node`.
+Add the same `--prefix <prefix>` if you installed with a one-off prefix.
+
+For the standalone curl install, `qa uninstall` removes the `qa` binary. Saved
+CLI data stays in place. Remove project installs with the project's package
+manager.
+
 ## Troubleshoot
 
 Run `qa doctor` to print the install method, resolved binary path, every
