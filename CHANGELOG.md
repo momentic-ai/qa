@@ -1,5 +1,11 @@
 # qa
 
+## 0.40.1
+
+### Patch Changes
+
+- 82a3447: Keep mobile handoff details visible in session reads.
+
 ## 0.40.0
 
 ### Minor Changes
