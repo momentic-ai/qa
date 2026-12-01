@@ -1,5 +1,11 @@
 # qa
 
+## 0.39.1
+
+### Patch Changes
+
+- f80405e: Let Mac sessions use `--environment`, `--env-file` and `--env-var`.
+
 ## 0.39.0
 
 ### Minor Changes
