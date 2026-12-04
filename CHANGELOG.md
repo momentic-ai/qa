@@ -1,5 +1,18 @@
 # qa
 
+## 0.41.0
+
+### Minor Changes
+
+- 35ba0c5: Add --prefer-no-questions to let Mo make reasonable judgment calls unless blocked.
+
+### Patch Changes
+
+- 4654c5d: Clarify coverage fields in exported Mo reports.
+- cb4a5d4: Hide the alpha `--webgl` option from `qa start --help` and the bundled skill. Existing scripts that pass it keep working.
+- 992891e: The `momentic-test` skill now runs approved side-effect steps once in the authoring session instead of rerunning the whole test
+- 21984f2: Document blocked and unverified coverage in Mo report exports.
+
 ## 0.40.1
 
 ### Patch Changes
