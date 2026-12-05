@@ -1,5 +1,12 @@
 # qa
 
+## 0.41.1
+
+### Patch Changes
+
+- 3b87bd6: `qa tunnel update` now explains when a Connector is not found in the API key's organization instead of reporting an unexpected exit.
+- 94bfc21: Explain how to recover when `qa report` can't write to its output folder, instead of exiting unexpectedly.
+
 ## 0.41.0
 
 ### Minor Changes
