@@ -1,5 +1,17 @@
 # qa
 
+## 0.42.0
+
+### Minor Changes
+
+- dcbb7a5: Support macOS build uploads in the QA CLI.
+
+### Patch Changes
+
+- 72527da: Use organization instead of workspace in CLI messages and setup copy.
+- 840f43c: Security updates.
+- ec269b2: Clarify Mo macOS target guidance in the CLI skill.
+
 ## 0.41.1
 
 ### Patch Changes
