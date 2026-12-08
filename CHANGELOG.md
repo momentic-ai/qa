@@ -1,5 +1,11 @@
 # qa
 
+## 0.42.2
+
+### Patch Changes
+
+- 4b8a3c3: Removed the hidden `--browser-provider` option from `qa start`. Mo sessions always use Browser Fleet.
+
 ## 0.42.1
 
 ### Patch Changes
