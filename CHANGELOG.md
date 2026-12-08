@@ -1,5 +1,13 @@
 # qa
 
+## 0.42.1
+
+### Patch Changes
+
+- d4b7ba1: Upload iOS simulator builds with the `.app` folder at the archive root.
+- 8ab2e16: Tunnel enrollment credentials now use post-quantum hybrid encryption (X25519 + ML-KEM-768).
+- 7d2b027: Tell agents to record Mo finding outcomes with `qa bugs fix`, `accept`, or `dismiss` after fixing or verifying them.
+
 ## 0.42.0
 
 ### Minor Changes
