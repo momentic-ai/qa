@@ -1,5 +1,18 @@
 # qa
 
+## 0.43.0
+
+### Minor Changes
+
+- 081cd5f: Rename Mo sessions from the CLI with qa rename.
+
+### Patch Changes
+
+- 952ca97: `qa tunnel start` now restarts a tunnel that stays disconnected for five minutes, and exits after two failed restarts so your service manager can start it again.
+- b8b4c7c: Fix the Windows Server 2016 Node.js build of qa crashing on every command, including qa --version.
+- 8ebb634: `qa tunnel list` now shows whether each tunnel is connected to Momentic, and a tunnel whose process died shows as `offline` instead of blocking `stop` or a restart.
+- e75d768: Better failure handling for screenshot timeouts
+
 ## 0.42.2
 
 ### Patch Changes
