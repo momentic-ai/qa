@@ -56,6 +56,12 @@ The npm launcher requires Node.js 22.12 or later in the 22.x series, or Node.js
 and musl), and Windows x64. Linux musl requires `libstdc++`. Keep optional
 dependencies enabled so npm can install your system's binary.
 
+## Web
+
+`qa web <command>` runs the version-matched Momentic web CLI; `qa install web`
+installs its runtime pack ahead of time. Existing `momentic` installations
+remain available.
+
 ## Mobile
 
 `qa mobile` installs the version-matched mobile runtime pack on first use;
