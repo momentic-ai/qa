@@ -1,5 +1,18 @@
 # qa
 
+## 0.44.0
+
+### Minor Changes
+
+- f7f61fd: Add the web CLI to qa.
+- bde0897: Show `qa start --macos`, `--macos-build` and `qa macos-build` in help. Organizations without Mac access are told to contact their Momentic representative.
+
+### Patch Changes
+
+- ffcbd73: Report a timed-out request to the Momentic API as a retryable error that says to rerun the command, instead of an unexpected exit.
+- c49ecdc: Keep fresh evidence for review when a similar finding was previously fixed.
+- 22f8a73: `qa tunnel start` now exits with an error when the Connector can't load its identity key, instead of staying up offline.
+
 ## 0.43.0
 
 ### Minor Changes
