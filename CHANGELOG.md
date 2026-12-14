@@ -1,5 +1,12 @@
 # qa
 
+## 0.44.1
+
+### Patch Changes
+
+- 36ece7f: Fix iOS typing failures when entering long strings containing emojis.
+- aae6e22: Record a finding a verifier confirms after first reporting it blocked.
+
 ## 0.44.0
 
 ### Minor Changes
