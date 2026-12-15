@@ -1,5 +1,11 @@
 # qa
 
+## 0.45.0
+
+### Minor Changes
+
+- aa467e1: Search findings across sessions and save one triage decision for selected findings.
+
 ## 0.44.1
 
 ### Patch Changes
