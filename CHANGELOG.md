@@ -1,5 +1,11 @@
 # qa
 
+## 0.46.0
+
+### Minor Changes
+
+- 7abd276: Show whether a finding was introduced by a pull request or already existed on the base branch.
+
 ## 0.45.0
 
 ### Minor Changes
