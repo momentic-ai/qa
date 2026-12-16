@@ -1,5 +1,15 @@
 # qa
 
+## 0.47.0
+
+### Minor Changes
+
+- 723a1fc: Retest selected findings across sessions with `qa bugs retest`.
+
+### Patch Changes
+
+- b439d12: Show confirmed findings as Accepted instead of Open. `qa bugs search --status accepted` and `qa bugs set-status ... needs-review` replace the `open` values, which still work.
+
 ## 0.46.0
 
 ### Minor Changes
