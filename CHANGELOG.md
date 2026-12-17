@@ -1,5 +1,17 @@
 # qa
 
+## 0.48.0
+
+### Minor Changes
+
+- 8a798d6: Start a paired Android and iOS Mo session by passing one --target per device to qa start.
+
+### Patch Changes
+
+- afaf4d2: Use a selected upload for mobile PR testing or omit the build to test the captured PR revision on demand.
+- c6137cc: Keep mobile report exports from attaching another device’s recording to a screenshot.
+- 9b327fe: The `momentic-test` skill now creates every new test with `momentic_test_create`, says when to write steps directly in YAML and when to build them live with the MCP tools, and describes creating and removing test data as best practice in shared environments.
+
 ## 0.47.0
 
 ### Minor Changes
