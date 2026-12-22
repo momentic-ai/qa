@@ -1,5 +1,22 @@
 # qa
 
+## 0.49.0
+
+### Minor Changes
+
+- 8a4fd56: Filter findings by PR origin with `qa bugs list --origin` and `qa bugs search --origin`. Choose `introduced`, `preexisting`, or `unclassified`.
+
+### Patch Changes
+
+- c7dd76e: With `login --no-browser`, the sign-in prompt now says to open the link instead of saying it is opening a browser.
+- 296340a: Stop warning about a missing browser replay, network log and page URL for Android and iOS findings in paired report exports.
+- bfdd27b: Clarify how to choose an app build or start without one on a single physical phone in Mo.
+- f92e9bd: Use `qa sessions list --scope organization` to list unarchived sessions across your organization. The `--pr` filter now includes sessions started without GitHub updates.
+- ccc6bd3: qa skills only asks you to sign in when you aren't signed in, suggests npx with your installed qa package only when you ran qa through npx or a package script, and names the mo-qa invocation for your agent; unauthenticated commands now say "Not signed in"; the mo-qa skill installs a missing qa CLI without asking. qa tunnel start without sign-in now fails right away and no longer leaves a record that blocks the next start. qa read --timeout now stops within 10 seconds of its timeout when the server doesn't answer, instead of retrying the full wait.
+- b77f707: Show when Mo stopped because a session reached its spend limit.
+- 8d41eac: Mac upload errors now say that Mac testing requires the Scale plan and link to billing.
+- 425a886: Stop warning about a missing browser replay, network log and page URL for Android and iOS findings in single-device report exports. A finding saved without device details still gets these warnings.
+
 ## 0.48.0
 
 ### Minor Changes
