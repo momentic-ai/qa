@@ -1,5 +1,17 @@
 # qa
 
+## 0.49.1
+
+### Patch Changes
+
+- 0b3fef0: On Windows Server 2016 x64, the npm `qa` command now uses Node.js by default so shared MCP configurations work without a separate Windows command.
+- 029e645: Fix closing blank browser tabs.
+- 927b556: New MCP configurations from `qa web install-mcp` and `qa mobile install-mcp` launch the server through `qa` instead of downloading a standalone CLI.
+- f293c4d: Show Mo’s PR explanation in exported bug reports when available. Tell coding agents to automatically triage and fix any findings.
+- 49fffa8: Run mobile tests on hosted iPad, iPhone Duo and Android tablet devices. Choose the device model in a test's options or set emulator.remoteEmulatorSettings.iosDeviceModel and androidDeviceModel. Local iOS simulators now accept iPad device types. When you start the editor, the CLI warns you if it doesn't recognize a saved device model and shows you how to upgrade.
+- bdcb43e: In Mo browser sessions, AI element targeting now double-checks a result that does not match the text named in the step and asks again before acting, reducing clicks on a neighbouring element.
+- 1717fc4: Report when an uploaded build could not be synced for remote emulators and simulators, instead of a plain success.
+
 ## 0.49.0
 
 ### Minor Changes
