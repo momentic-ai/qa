@@ -1,5 +1,14 @@
 # qa
 
+## 0.49.2
+
+### Patch Changes
+
+- a10f9ef: Ask your coding agent to fix bugs Mo finds on a pull request and push fixes for Mo to verify. The mo-qa skill checks up to 3 revisions by default.
+- 5199e26: In Mo browser sessions, double-check AI element targeting even when the described label appears more than once on the page.
+- e486298: `qa bugs` and `qa report` show when Mo marked a bug as a duplicate, and name the original.
+- 91ea4f4: Distinguish web and mobile PR results when both GitHub checks are named Mo testing.
+
 ## 0.49.1
 
 ### Patch Changes
