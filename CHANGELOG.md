@@ -1,5 +1,11 @@
 # qa
 
+## 0.49.4
+
+### Patch Changes
+
+- 3196f13: Help coding agents recognize testing and QA requests even when you don't mention Momentic or Mo by name.
+
 ## 0.49.3
 
 ### Patch Changes
